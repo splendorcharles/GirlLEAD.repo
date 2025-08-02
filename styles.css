@@ -1,0 +1,194 @@
+body{
+    
+    margin-top: 0;
+    margin-bottom: 0;
+}   
+
+
+.container{
+    background-image: url("img.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 80%;
+    height: 450px;
+}
+
+
+
+.page-home{
+    display: flex;
+    width: 100%;
+    
+}
+
+.page-logo{
+    width: 70px;
+    height: 30px;
+    padding: 8px;
+    margin-left: 75px;
+    margin-top: 18px;
+}
+
+nav{
+  
+  width: 40%; 
+  justify-content: flex-end;
+  height: 40px;
+   margin-top: 18px;
+margin-left: 300px;
+vertical-align: top;
+
+  
+}
+
+nav > ul{
+    
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    margin-block: 0;
+}
+
+nav > ul > li{
+   color: white;
+    margin: 0.02rem;
+    padding: 0.2rem;
+    display: block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+.page-info{
+    display: inline-block;
+    width: 40%;
+}
+
+.page-description{
+    margin-left: 75px;
+    width: 380px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+    font-weight: 700px;
+    font-size: 40px;
+    line-height: 43px;
+    color: rgba(255, 255, 255, 0.904);
+}
+
+.page-jiggy, .stay-insured{
+    color: rgba(0, 0, 255, 0.909);
+}
+
+p{
+    margin-left: 75px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(255, 255, 255, 0.886);
+    font-size: 11px;
+    width: 350px;
+}
+
+.page-access{
+    margin-left: 75px;
+    margin-top: 12px;
+    margin-right: 16px;
+    border: 0;
+    border-radius: 3px;
+    padding: 6px 12px;
+    background-color:  #0066ccfa;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    
+    
+}
+
+.page-preview{
+    margin-top: 12px;
+    border: 0;
+    border-radius: 3px;
+    padding: 6px 12px;
+    background-color: #80aeee93;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    
+}
+
+.page-advert{
+    display: inline-block;
+    width: 400px;
+
+    
+    
+    
+    
+}
+
+.picture{
+    width: 300px;
+    height: 300px;
+    margin-top: 0px;
+    object-fit: contain;
+    border-radius: 200px;
+    margin-left: 80px;
+    background-color: rgba(128, 128, 128, 0.614);  
+    
+}
+
+.flex-container{
+    background-color: white;
+    width: 80%;
+    height: 1000px;
+}
+
+.page-sponsor{
+    width: 100%;
+}
+
+
+.sponsorship{
+    width: 85%;
+    margin-left: 68px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;  
+}
+
+.page-about{
+    display: block;
+    border-top: 3px solid blue;
+    width: 55px;
+    margin-left: 85px;
+    margin-top: 70px;
+    border-radius: 1px;
+
+}
+
+.page-details{
+    width: 220px;
+    padding: 10px;
+    font-family: sans-serif;
+    font-size: 23px;
+    font-weight: 500px;
+    margin-left: -12px;
+    margin-top: 12px;
+
+}
+.bold{
+    color: rgba(0, 0, 255, 0.82);
+    
+    
+}
+
+.small{
+    color: rgba(0, 0, 255, 0.909);
+}
+
+.page-inquiry{
+    margin-left: -13px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 11px;
+    color: rgba(128, 128, 128, 0.614);
+
+}
