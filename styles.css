@@ -1,25 +1,19 @@
 body{
     
-    margin-top: 0;
-    margin-bottom: 0;
 }   
-
 
 .container{
     background-image: url("img.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    width: 80%;
-    height: 450px;
+    width: 100%;
+    height: 485px;
 }
-
-
 
 .page-home{
     display: flex;
-    width: 100%;
-    
+    width: 100%; 
 }
 
 .page-logo{
@@ -27,66 +21,60 @@ body{
     height: 30px;
     padding: 8px;
     margin-left: 75px;
-    margin-top: 18px;
+    margin-top: 10px;
 }
-
 nav{
-  
-  width: 40%; 
+  width: 50%; 
   justify-content: flex-end;
   height: 40px;
-   margin-top: 18px;
-margin-left: 300px;
-vertical-align: top;
-
-  
+  margin-top: 18px;
+  margin-left: 400px;
+  vertical-align: top; 
 }
-
 nav > ul{
-    
     display: flex;
     justify-content: space-around;
     flex-wrap: nowrap;
     margin-block: 0;
 }
-
 nav > ul > li{
-   color: white;
-    margin: 0.02rem;
-    padding: 0.2rem;
+    padding: 8px;
     display: block;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 11px;
+    font-family: "roboto", sans-serif;
+    font-size: 11px;  
 }
-
+a:hover{
+    color: red; 
+ }
+ a{
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+ }
 .page-info{
     display: inline-block;
     width: 40%;
 }
-
 .page-description{
     margin-left: 75px;
     width: 380px;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    
+    font-family: "roboto", sans-serif;
     font-weight: 700px;
-    font-size: 40px;
-    line-height: 43px;
+    font-size: 50px;
+    line-height: 50px;
     color: rgba(255, 255, 255, 0.904);
 }
-
 .page-jiggy, .stay-insured{
     color: rgba(0, 0, 255, 0.909);
 }
-
 p{
     margin-left: 75px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "roboto", sans-serif;
     color: rgba(255, 255, 255, 0.886);
-    font-size: 11px;
-    width: 350px;
+    font-size: 15px;
+    width: 480px;
+    line-height: 18px;
 }
-
 .page-access{
     margin-left: 75px;
     margin-top: 12px;
@@ -94,36 +82,25 @@ p{
     border: 0;
     border-radius: 3px;
     padding: 6px 12px;
-    background-color:  #0066ccfa;
+    background-color:  #284F8A;
     color: white;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 11px;
-    
-    
+    font-size: 11px; 
 }
-
 .page-preview{
     margin-top: 12px;
     border: 0;
     border-radius: 3px;
     padding: 6px 12px;
-    background-color: #80aeee93;
+    background-color:  #6E83A480;
     color: white;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 11px;
-    
+    font-size: 11px;  
 }
-
 .page-advert{
     display: inline-block;
     width: 400px;
-
-    
-    
-    
-    
 }
-
 .picture{
     width: 300px;
     height: 300px;
@@ -131,54 +108,44 @@ p{
     object-fit: contain;
     border-radius: 200px;
     margin-left: 80px;
-    background-color: rgba(128, 128, 128, 0.614);  
-    
+    background-color: #D5DDEE2E;  
 }
-
-.flex-container{
+.page-box{
     background-color: white;
-    width: 80%;
-    height: 1000px;
-}
-
-.page-sponsor{
     width: 100%;
+    height: auto;
 }
-
-
+.page-sponsor{
+    width: 1100px;
+    height: auto;
+}
 .sponsorship{
-    width: 85%;
+    width: 100%;
     margin-left: 68px;
     padding-top: 20px;
     padding-bottom: 10px;
     padding-left: 10px;
     padding-right: 10px;  
 }
-
 .page-about{
     display: block;
-    border-top: 3px solid blue;
+    border-top: 3px solid rgba(0, 0, 255, 0.82);
     width: 55px;
     margin-left: 85px;
     margin-top: 70px;
-    border-radius: 1px;
-
+    border-radius: 2px;
 }
-
 .page-details{
     width: 220px;
     padding: 10px;
-    font-family: sans-serif;
+    font-family: "roboto", sans-serif;
     font-size: 23px;
     font-weight: 500px;
-    margin-left: -12px;
+    margin-left: -10px;
     margin-top: 12px;
-
 }
 .bold{
-    color: rgba(0, 0, 255, 0.82);
-    
-    
+    color: rgba(0, 0, 255, 0.82);  
 }
 
 .small{
@@ -186,9 +153,408 @@ p{
 }
 
 .page-inquiry{
-    margin-left: -13px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-size: 11px;
+    margin-left: -2px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
     color: rgba(128, 128, 128, 0.614);
+    line-height: 20px;
+    margin-top: -20px; 
+}
 
+.box{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: top;
+    justify-content: space-between;
+    
+}
+.page-signatory{
+    width: 400px;
+    height: 450px;
+    margin-left: 100px; 
+}
+.human{
+    width: 100%;
+    height: auto;
+}
+.page-checklist{
+     width: 550px;
+     margin-top: 100px;
+     margin-left: 250px;
+}
+
+.page-entity{
+    font-family: "poppins", sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    width: 400px;
+    color: rgba(0, 0, 0, 0.852)
+}
+
+.page-repeat{
+    width: 480px;
+     margin-left: -2px;
+    font-family: "roboto", sans-serif;
+    font-size: 15px;
+    color: rgba(128, 128, 128, 0.614);
+    line-height: 23px;  
+}
+.check li {
+      display: flex;
+      align-items: center; 
+      width: 400px;
+      font-size: 16px;
+      font-family: "Roboto", sans-serif;
+      font-weight: 500;
+      color: rgba(0, 0, 0, 0.795); 
+    }
+    .check li::before{
+        content: url("Vector.png");
+        width: 20px;
+        height: 20px;
+        padding: 8px;
+        margin-right: 15px;
+        margin-left: -50px;
+    }
+
+.page-registration{
+    background-color: #284F8A;
+    padding: 4px 16px;
+    border: 0;
+    border-radius: 2px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 24px;
+    letter-spacing: 0.15px;
+    text-align: center;
+}
+.page-preference{
+    border-top: 3px solid rgba(0, 0, 255, 0.82);
+    width: 55px;
+    margin-left: 85px;
+    margin-top:150px;
+    border-radius: 2px;
+}
+.choice{
+    display: block;
+    width:350px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    margin-left:-10px;
+    margin-top: 12px;
+    padding: 8px;
+    color: #000000db;
+}
+.color{
+    color:  rgba(0, 0, 255, 0.82);
+}
+.letter{
+    color:  rgba(0, 0, 255, 0.82);
+}
+
+.page-extra{
+   width: 380px;
+   height: 150px;
+   margin-left: 145px;
+   color: rgba(0, 0, 0, 0.29);
+}
+.protect{
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.877); 
+    margin-left: -5px;
+    margin-top: 55px;
+    
+}
+.level{
+    font-size: 16px;
+    font-weight: 300;
+    width: 500px;
+    margin-left: -65px;
+    color: rgba(128, 128, 128, 0.614);
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    align-items: center;
+    margin-top: -25px;
+}
+.level::before{
+    content: url("Frame\ 15.png");
+    display: flex;
+    justify-content: flex-end;
+    width: 100px;
+    line-height: 24px;
+    margin-right: 10px;
+    margin-top: -20px;   
+}
+.potentials{
+font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.877); 
+    margin-left: -5px;
+    margin-top: 30px;
+}
+.high{
+    font-size: 16px;
+    font-weight: lighter;
+    width: 500px;
+    margin-left: -65px;
+    color: rgba(128, 128, 128, 0.614);
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    align-items: center;
+    margin-top: -35px;
+    margin-bottom: 30px;
+}
+.high::before{
+    content: url("Frame\ 15\ \(1\).png");
+    display: flex;
+    justify-content: flex-end;
+    width: 100px;
+    line-height: 22px;
+    margin-right: 10px;
+    margin-top: -15px;   
+}
+ .saving{
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.877); 
+    margin-left: -5px;
+    margin-top: 55px;
+}
+.discount{
+    font-size: 16px;
+    font-weight: lighter;
+    width: 500px;
+    margin-left: -65px;
+    color: rgba(128, 128, 128, 0.614);
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+.discount::before{
+    content: url("Frame\ 15\ \(2\).png");
+    display: flex;
+    justify-content: flex-end;
+    width: 100px;
+    line-height: 22px;
+    margin-bottom:;
+    margin-right: 10px;
+    margin-top: -20px;   
+}
+  .page-nigga{
+    display: flex;
+    width: 300px;
+    margin-top: -280px;
+    justify-content: flex-end;
+    margin-left: 700px;
+
+  }
+  .page-nigga img{
+    width: 300px;
+    height: 500px;
+    margin-top: -100px;
+  }
+  .render{
+    border-top: 3px solid rgba(0, 0, 255, 0.82);
+    width: 60px;
+    margin-left: 85px;
+    margin-top:150px;
+    border-radius: 2px;
+  }
+ .company{
+    display: block;
+    width:500px;
+    padding: 8px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    margin-left: -10px;
+    margin-top: 8px;
+    color: rgba(0, 0, 0, 0.82);
+}
+.server, .at{
+    color: rgba(0, 0, 255, 0.82);;
+}
+.end{
+    width: 500px;
+    padding: 10px;
+    margin-left: -12px;
+    margin-top: -5px;
+    color: rgba(128, 128, 128, 0.614);
+    line-height: 22px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+}
+.page-support{
+    width: 950px;
+    height: 200px;
+    margin-left: 80px;
+    display: flex;
+    flex-direction: horizontal;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+.car::before{
+    display: flex;
+    content: url("Frame\ 9.png");
+     justify-content: flex-start;
+}
+.life::before{
+    display: flex;
+    content: url("Frame\ 9\ \(1\).png");
+    justify-content: flex-start;
+    
+}
+.home::before{
+    display: flex;
+    content: url("Frame\ 9\ \(2\).png");
+    justify-content: flex-start;
+    
+}
+.car, .life, .home{
+    justify-content: space-between;
+    width: 340px;
+    height: 80px;
+    padding: 16px;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    color: #000000cb;  
+}
+
+.top, .middle, .bottom{
+ margin-left: -310px;
+ margin-top: 100px;
+ width: 350px;
+ font-size: 15px;
+ font-family: "Roboto", sans-serif;
+ font-weight: 500;
+ padding: 8px;
+ color: rgba(128, 128, 128, 0.614);
+line-height: 22px;
+}
+.page-end{
+    margin-top: 80px;
+    margin-left: 85px;
+    width
+    height: 100px;
+    border-top: 3px solid rgba(0, 0, 255, 0.82);
+    width: 60px;
+}
+.clients{
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+    width: 400px;
+    color: rgba(0, 0, 0, 0.847);  
+}
+.policy{
+     width: 500px;
+    margin-left: 2px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    color: rgba(128, 128, 128, 0.614);
+}
+.our, .best{
+    color: rgba(0, 0, 255, 0.772);
+}
+.page-collaboration{
+    display: flex;
+    width: 1010px;
+    margin-left: 80px;
+    margin-top: 30px;
+    background-color: red;
+}
+.page-collaboration img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: green;
+    margin-left: 190px;
+}
+.page-footer{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 85px;
+    width: 1000px;
+    height: 300px;
+    margin-bottom: 2px rgba(128, 128, 128, 0.614);
+}
+.page-footer img{
+    width: 120px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 2px;
+    color: black;
+}
+
+.zaanii{
+    display: block; 
+    margin-top: 90px;
+    width: 280px;
+    font-size: 16px;
+    line-height: 23px;
+    margin-left: -120px;
+    color: rgba(128, 128, 128, 0.614);
+}
+  
+.page-align{
+    display: flex;
+    width:150px;
+    margin-top: 30px;
+    margin-left: 50px;
+    font-size: 20px;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.804);
+    font-family: "Poppins", sans-serif; 
+}
+.page-align ul > li{  
+     display: flex;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: rgba(128, 128, 128, 0.614);
+    margin-left: -110px ;
+    margin-top: 30px;
+}
+.page-team{
+    display: flex;
+    margin-left: 80px;
+}
+.page-contact{
+    margin-left: 60px;
+}
+.page-contact li{
+    display: flex;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    margin-top: 20px;
+     color: rgba(128, 128, 128, 0.614);
+}
+.page-reserve{
+    border-top: 2px solid rgba(128, 128, 128, 0.514);
+    display: block;
+    margin-left: 85px;
+    margin-right: 85px;
+}
+.copyrights{
+    display: block;
+    margin-left: 360px;
+    margin-top: 20px;
+    padding: 10px;
+    color: rgba(0, 0, 0, 0.614);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;  
 }
